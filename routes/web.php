@@ -21,7 +21,7 @@ Route::get('/home', function () {
     return view('home/home');
 });
 
-use App\Http\Controllers\LoginController;
+//use App\Http\Controllers\LoginController;
 
 //Route::resource('login', LoginController::class);
 
