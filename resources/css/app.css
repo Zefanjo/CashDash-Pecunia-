@@ -2,8 +2,9 @@ body {
     background-color: #333333;
     display: flex;
     color: white;
-    height: 98vh;
     justify-content: center;
+    flex-direction: column;
+    align-items: center;
     font-family: Arial, serif;
 }
 
@@ -13,7 +14,6 @@ input {
 }
 
 h1 {
-    position:absolute;
     margin:50px;
 }
 
@@ -67,8 +67,4 @@ h1 {
 #homeplaceholdertext {
     align:center;
     left: 43%;
-}
-
-.noscroll {
-    overflow-y: hidden;
 }

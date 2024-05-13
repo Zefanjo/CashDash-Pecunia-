@@ -9,7 +9,7 @@
     <link rel="icon" type="image/x-icon" href="/images/cashdash.svg">
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
-<body class="noscroll">
+<body>
 <h1>Welcome to CashDash.</h1>
 <div id="loginBar">
     <div id="loginContent">
