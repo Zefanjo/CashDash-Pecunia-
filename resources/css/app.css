@@ -1,0 +1,65 @@
+body {
+    background-color: #333333;
+    display: flex;
+    color: white;
+    height: 98vh;
+    justify-content: center;
+    font-family: Arial, serif;
+}
+
+input {
+    text-align:center;
+    margin:15px;
+}
+
+h1 {
+    position:absolute;
+    margin:50px;
+}
+
+#loginBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#loginContent {
+    background-color: black;
+    width:700px;
+    height:350px;
+}
+
+#loginTitle {
+    display:flex;
+    justify-content: center;
+    margin:15px;
+
+}
+
+#loginFields > form{
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#accountLink {
+    display:flex;
+    justify-content: center;
+    align-items:flex-end;
+    color: #5484e1;
+    margin:50px;
+}
+
+#logo {
+    height:100px;
+    width:100px;
+    filter: invert(1);
+    position:absolute;
+}
+
+#createLink {
+    display:flex;
+    justify-content: center;
+    margin:30px;
+    color:cornflowerblue;
+}
