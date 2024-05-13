@@ -11,7 +11,7 @@
 </head>
 <body>
 
-<h1>Register here</h1>
+<h1 id="margin">Register here</h1>
 <div id="loginBar">
     <div id="loginContent">
         <img id="logo" src="/images/cashdash.svg" alt="logo">
