@@ -30,10 +30,10 @@
                 <p>{{ $message }}</p>
                 @enderror
                 <label for="password">Password</label>
+                <input type="password" placeholder="Password" size="30" id="password">
                 @error('password')
                 <p>{{ $message }}</p>
                 @enderror
-                <input type="password" placeholder="Password" size="30" id="password">
                 <button type="submit">Create account</button>
             </form>
         </div>

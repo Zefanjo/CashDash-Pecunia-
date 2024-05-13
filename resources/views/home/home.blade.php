@@ -9,7 +9,7 @@
     <link rel="icon" type="image/x-icon" href="/images/cashdash.svg">
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
-<body style="display:block>
+<body style="display:block">
 <h1 id="homeplaceholdertext">Home</h1>
 </body>
 </html>
