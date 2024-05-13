@@ -63,3 +63,12 @@ h1 {
     margin:30px;
     color:cornflowerblue;
 }
+
+#homeplaceholdertext {
+    align:center;
+    left: 43%;
+}
+
+.noscroll {
+    overflow-y: hidden;
+}
