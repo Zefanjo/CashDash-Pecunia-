@@ -21,7 +21,6 @@ input {
 }
 
 #loginBar {
-    color:white;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -55,9 +54,8 @@ input {
 }
 
 #logo {
-    height:100px;
-    width:100px;
-    filter: invert(1);
+    height:80px;
+    width:80px;
     position:absolute;
 }
 

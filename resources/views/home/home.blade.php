@@ -11,6 +11,7 @@
 </head>
 <body>
 <div id="topBar">
+    <img id="logo" src="/images/cashdash.svg" alt="logo">
 <h2 id="homeplaceholdertext">Home</h2>
 </div>
 <div id="homeScreen">
