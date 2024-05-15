@@ -87,10 +87,12 @@ input {
 
 #email, #password, #name {
     background-color: black;
+    border: 1px solid black;
 }
 
 .submit{
     background-color: black;
     color: grey;
+    border: 1px solid black;
 }
 
