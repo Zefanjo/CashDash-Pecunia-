@@ -14,7 +14,7 @@
     <img id="logo" src="/images/cashdash.svg" alt="logo">
 <h2 id="homeplaceholdertext">Home</h2>
 </div>
-<div id="homeScreen">
+<div id="homeText">
     Welcome (user), Ready to make some rich decisions?
 </div>
 </body>

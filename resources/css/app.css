@@ -78,6 +78,10 @@ input {
     margin:-10px;
 }
 
-#homeScreen {
+#homeText {
     font-size: 30px;
+}
+
+#email, #password, #name {
+    background-color: black;
 }
