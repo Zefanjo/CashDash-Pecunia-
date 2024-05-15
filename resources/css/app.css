@@ -87,10 +87,13 @@ input {
 
 #email, #password, #name {
     background-color: black;
+    border: 1px solid black;
+    }
+
 }
 
-.submit{
+.SubmitButton{
     background-color: black;
-    color: grey;
+    color: white;
 }
 
