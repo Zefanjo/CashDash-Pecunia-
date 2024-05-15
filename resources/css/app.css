@@ -30,6 +30,8 @@ input {
     background-color: #3a0057;
     width:700px;
     height:350px;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 #loginTitle {
@@ -63,7 +65,8 @@ input {
     display:flex;
     justify-content: center;
     margin:30px;
-    color:cornflowerblue;
+    color:darkgrey;
+    text-decoration: none;
 }
 
 #homeplaceholdertext {
@@ -91,3 +94,4 @@ input {
     background-color: black;
     color: grey;
 }
+
