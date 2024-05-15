@@ -63,7 +63,8 @@ input {
     display:flex;
     justify-content: center;
     margin:30px;
-    color:cornflowerblue;
+    color:darkgrey;
+    text-decoration: none;
 }
 
 #homeplaceholdertext {
@@ -90,3 +91,4 @@ input {
     background-color: black;
     color: grey;
 }
+
