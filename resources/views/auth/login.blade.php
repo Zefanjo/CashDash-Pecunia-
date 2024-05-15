@@ -10,7 +10,7 @@
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
 <body>
-<h1>Welcome to CashDash.</h1>
+<h1>Welcome to CashDash</h1>
 <div id="loginBar">
     <div id="loginContent">
         <img id="logo" src="/images/cashdash.svg" alt="logo">
