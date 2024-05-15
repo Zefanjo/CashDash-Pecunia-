@@ -1,7 +1,10 @@
 body {
-    background-color: #333333;
+    background: rgb(255,255,255);
+    background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(255,255,255,1) 30%, rgba(0,191,131,1) 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     display: flex;
-    color: white;
+    color: #000000;
     justify-content: center;
     flex-direction: column;
     align-items: center;
@@ -18,13 +21,14 @@ input {
 }
 
 #loginBar {
+    color:white;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 #loginContent {
-    background-color: black;
+    background-color: lightgreen;
     width:700px;
     height:350px;
 }
@@ -70,7 +74,7 @@ input {
 }
 
 #topBar {
-    background-color: black;
+    background-color: lightgreen;
     width:100vw;
     height:10%;
     margin:-10px;
