@@ -84,6 +84,7 @@ input {
 
 #email, #password, #name {
     background-color: black;
+    color:white;
 }
 
 .submit{
