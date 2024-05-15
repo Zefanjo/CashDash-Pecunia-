@@ -34,7 +34,7 @@
                 @error('password')
                 <p>{{ $message }}</p>
                 @enderror
-                <button type="submit">Create account</button>
+                <button type="submit" class="submit">Create account</button>
             </form>
         </div>
     </div>
