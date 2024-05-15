@@ -30,6 +30,8 @@ input {
     background-color: #3a0057;
     width:700px;
     height:350px;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 #loginTitle {
