@@ -10,12 +10,26 @@
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
 <body>
-<div id="topBar">
-    <img id="logo" src="/images/cashdash.svg" alt="logo">
-<h2 id="homeplaceholdertext">Home</h2>
-</div>
-<div id="homeText">
-    Welcome (user), Ready to make some rich decisions?
-</div>
+    <div id="topBar">
+        <img id="logo" src="/images/cashdash.svg" alt="logo">
+        <div id="flex">
+            <div class="buttons">
+                Settings
+            </div>
+            <div class="buttons">
+                Transactions
+            </div>
+            <h2 id="homeplaceholdertext">Home</h2>
+            <div class="buttons">
+                Savings
+            </div>
+            <div class="buttons">
+                Log Out
+            </div>
+        </div>
+    </div>
+    <div id="homeText">
+        Welcome (user), Ready to make some rich decisions?
+    </div>
 </body>
 </html>
