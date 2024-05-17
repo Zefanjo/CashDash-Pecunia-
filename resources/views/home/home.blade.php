@@ -29,7 +29,7 @@
         </div>
     </div>
     <div id="homeText">
-        Welcome (user), Ready to make some rich decisions?
+        Welcome [user], Ready to make some rich decisions?
     </div>
 </body>
 </html>
