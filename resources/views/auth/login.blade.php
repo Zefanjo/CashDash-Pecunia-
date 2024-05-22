@@ -19,9 +19,9 @@
             <form method="POST" action="{{ route('login') }}">
                 @csrf
                 <label for="email">E-mail</label>
-                <input type="text" placeholder="E-mail" size="30" id="email" oninvalid="this.setCustomValidity('Please Enter Your E-mail')" required>
+                <input type="text" placeholder="E-mail" size="30" id="email" required>
                 <label for="password">Password</label>
-                <input type="password" placeholder="Password" size="30" id="password" oninvalid="this.setCustomValidity('Please Enter Your Password')" required>
+                <input type="password" placeholder="Password" size="30" id="password" required>
                 <button type="submit" class="submit">Log In</button>
             </form>
         </div>
