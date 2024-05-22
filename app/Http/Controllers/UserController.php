@@ -11,7 +11,8 @@ class UserController extends Controller
      */
     public function index()
     {
-        //
+        $users = User::all();
+        return view('auth.login', ['users' => $users]);
     }
 
     /**
@@ -19,7 +20,9 @@ class UserController extends Controller
      */
     public function create()
     {
-        //
+        return view('auth.register', [
+            'users' => User::all()
+        ]);
     }
 
     /**
@@ -35,7 +38,16 @@ class UserController extends Controller
      */
     public function show(string $id)
     {
-        //
+        $request = request::all();
+        $data = $request->validated();
+        $data['active'] =1;
+        $data['email'] ='email';
+        $data['password'] ='password';
+        $project = new User($data);
+
+        $project->save();
+
+        return redirect()->route('auth.login');
     }
 
     /**
