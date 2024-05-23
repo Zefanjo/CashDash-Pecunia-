@@ -20,20 +20,11 @@
             <form method="POST" action="{{ route('register') }}">
                 @csrf
                 <label for="name">Username</label>
-                <input type="text" placeholder="Username" size="30" id="name">
-                @error('name')
-                <p>{{ $message }}</p>
-                @enderror
+                <input type="text" placeholder="Username" size="30" id="name" required>
                 <label for="email">E-mail</label>
-                <input type="text" placeholder="E-mail" size="30" id="email">
-                @error('email')
-                <p>{{ $message }}</p>
-                @enderror
+                <input type="text" placeholder="E-mail" size="30" id="email" required>
                 <label for="password">Password</label>
-                <input type="password" placeholder="Password" size="30" id="password">
-                @error('password')
-                <p>{{ $message }}</p>
-                @enderror
+                <input type="password" placeholder="Password" size="30" id="password" required>
                 <button type="submit" class="submit">Create account</button>
             </form>
         </div>

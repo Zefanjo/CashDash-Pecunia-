@@ -115,3 +115,12 @@ input {
     justify-content: space-evenly;
     align-items: center;
 }
+
+.buttonLinks {
+    color:white;
+    text-decoration: none;
+}
+
+p {
+    display:flex;
+}

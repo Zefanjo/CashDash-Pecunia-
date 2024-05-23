@@ -11,7 +11,7 @@
 </head>
 <body>
     <div id="topBar">
-        <img id="logo" src="/images/cashdash.svg" alt="logo">
+        <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
         <div id="flex">
             <div class="buttons">
                 Settings
@@ -19,12 +19,12 @@
             <div class="buttons">
                 Transactions
             </div>
-            <h2 id="homeplaceholdertext">Home</h2>
+            <h2 id="homeplaceholdertext"><a class="buttonLinks" href="/home">Home</a></h2>
             <div class="buttons">
                 Savings
             </div>
             <div class="buttons">
-                Log Out
+                <a class="buttonLinks" href="/">Log Out</a>
             </div>
         </div>
     </div>
