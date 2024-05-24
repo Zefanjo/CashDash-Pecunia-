@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\User;
 use Illuminate\Http\Request;
 
 class UserController extends Controller
@@ -30,7 +31,17 @@ class UserController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        $request = request::all();
+        dd(1);
+        $data = $request->validated();
+        $data['name'] ='name';
+        $data['email'] ='email';
+        $data['password'] ='password';
+        $user = new User($data);
+
+        $user->save();
+
+        return redirect()->route('auth.login');
     }
 
     /**
@@ -38,16 +49,7 @@ class UserController extends Controller
      */
     public function show(string $id)
     {
-        $request = request::all();
-        $data = $request->validated();
-        $data['active'] =1;
-        $data['email'] ='email';
-        $data['password'] ='password';
-        $project = new User($data);
-
-        $project->save();
-
-        return redirect()->route('auth.login');
+        //
     }
 
     /**
