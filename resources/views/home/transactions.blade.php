@@ -37,7 +37,7 @@
     </div>
 </div>
 <div id="homeText">
-    Welcome [user], Ready to make some rich decisions?
+    Transactions
 </div>
 </body>
 </html>
