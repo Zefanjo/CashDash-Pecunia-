@@ -121,6 +121,16 @@ input {
     text-decoration: none;
 }
 
+.activebuttons {
+    background-color: darkslategrey;
+    display:flex;
+    justify-content: center;
+    width:120px;
+    height:30px;
+    align-items: center;
+    border-radius:10px;
+}
+
 p {
     display:flex;
 }

@@ -13,7 +13,7 @@
     <div id="topBar">
         <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
         <div id="flex">
-            <a class="buttonLinks" href="/savings">
+            <a class="buttonLinks" href="/settings">
             <div class="buttons">
                 Settings
             </div>
