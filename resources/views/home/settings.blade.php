@@ -13,23 +13,31 @@
 <div id="topBar">
     <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
     <div id="flex">
-        <div class="buttons">
-            Settings
-        </div>
-        <div class="buttons">
-            Transactions
-        </div>
+        <a class="buttonLinks" href="/savings">
+            <div class="buttons">
+                Settings
+            </div>
+        </a>
+        <a class="buttonLinks" href="/transactions">
+            <div class="buttons">
+                Transactions
+            </div>
+        </a>
         <h2 id="homeplaceholdertext"><a class="buttonLinks" href="/home">Home</a></h2>
-        <div class="buttons">
-            Savings
-        </div>
-        <div class="buttons">
-            <a class="buttonLinks" href="/">Log Out</a>
-        </div>
+        <a class="buttonLinks" href="/savings">
+            <div class="buttons">
+                Savings
+            </div>
+        </a>
+        <a class="buttonLinks" href="/">
+            <div class="buttons">
+                Log Out
+            </div>
+        </a>
     </div>
 </div>
 <div id="homeText">
-    Welcome (user), Ready to make some rich decisions?
+    Welcome [user], Ready to make some rich decisions?
 </div>
 </body>
 </html>
