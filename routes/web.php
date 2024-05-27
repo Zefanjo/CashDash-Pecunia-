@@ -21,6 +21,18 @@ Route::get('/home', function () {
     return view('home/home');
 });
 
+Route::get('/savings', function () {
+    return view('home/savings');
+});
+
+Route::get('/settings', function () {
+    return view('home/settings');
+});
+
+Route::get('/transactions', function () {
+    return view('home/transactions');
+});
+
 //use App\Http\Controllers\LoginController;
 
 //Route::resource('login', LoginController::class);
