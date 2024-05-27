@@ -23,9 +23,11 @@
             <div class="buttons">
                 Savings
             </div>
+            <a class="buttonLinks" href="/">
             <div class="buttons">
-                <a class="buttonLinks" href="/">Log Out</a>
+                Log Out
             </div>
+            </a>
         </div>
     </div>
     <div id="homeText">
