@@ -25,13 +25,14 @@ Route::get('/transactions', function () {
     return view('home/transactions');
 });
 
+Route::get('/settings', function () {
+    return view('home/settings');
+});
+
 Route::get('/savings', function () {
     return view('home/savings');
 });
 
-Route::get('/settings', function () {
-    return view('home/settings');
-});
 
 
 //use App\Http\Controllers\LoginController;
