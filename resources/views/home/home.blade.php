@@ -31,13 +31,16 @@
             </a>
             <a class="buttonLinks" href="/">
             <div class="buttons">
-                Log Out
+                <form method='post' action="{{route('logout')}}">
+                    @csrf
+                    <button type="submit" class="buttons">Log Out</button>
+                </form>
             </div>
             </a>
         </div>
     </div>
     <div id="homeText">
-        Welcome [user], Ready to make some rich decisions?
+        Welcome {{ auth()->user()->name }}, Ready to make some rich decisions?
     </div>
 </body>
 </html>
