@@ -29,8 +29,8 @@ Route::get('/settings', function () {
     return view('home/settings');
 });
 
-Route::get('/savings', function () {
-    return view('home/savings');
+Route::get('/expenses', function () {
+    return view('home/expenses');
 });
 
 

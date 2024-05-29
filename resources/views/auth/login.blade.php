@@ -20,9 +20,9 @@
             <form method="POST" action="{{ route('login') }}">
                 @csrf
                 <label for="email">E-mail</label>
-                <input type="text" placeholder="E-mail" size="30" id="email" required>
+                <input type="text" placeholder="E-mail" size="30" id="email" name="email" required>
                 <label for="password">Password</label>
-                <input type="password" placeholder="Password" size="30" id="password" required>
+                <input type="password" placeholder="Password" size="30" id="password" name="password" required>
                 <button type="submit" class="submit">Log In</button>
             </form>
         </div>
@@ -30,6 +30,9 @@
             Create an account
         </a>
     </div>
+    @foreach ($errors->all() as $error)
+        {{ $error }}
+    @endforeach
 </div>
 </body>
 </html>
