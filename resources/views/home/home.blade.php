@@ -24,9 +24,9 @@
             </div>
             </a>
             <h2 id="homeplaceholdertext"><a class="buttonLinks" href="/home">Home</a></h2>
-            <a class="buttonLinks" href="/savings">
+            <a class="buttonLinks" href="/expenses">
             <div class="buttons">
-                Savings
+                Expenses
             </div>
             </a>
             <a class="buttonLinks" href="/">
