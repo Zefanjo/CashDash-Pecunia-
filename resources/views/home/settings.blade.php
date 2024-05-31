@@ -42,9 +42,9 @@
     </div>
 </div>
 <div id="settings">
-    Night/Day Mode
-    Change Username
-    Delete Account
+    <div id="lightDarkMode">Night/Day Mode</div>
+    <div id="changeName">Change Username</div>
+    <div id="deleteAccount">Delete Account</div>
 </div>
 </body>
 </html>
