@@ -29,10 +29,10 @@
         <a id="createLink" href="{{ route('register') }}">
             Create an account
         </a>
+        @foreach ($errors->all() as $error)
+            {{ $error }}
+        @endforeach
     </div>
-    @foreach ($errors->all() as $error)
-        {{ $error }}
-    @endforeach
 </div>
 </body>
 </html>
