@@ -1,13 +1,7 @@
 body {
-    background: rgb(0,0,0);
     background: linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 30%, rgba(89,0,133,1) 100%);
     background-repeat: no-repeat;
     background-attachment: fixed;
-    display: flex;
-    color: #ffffff;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
     font-family: Arial, serif;
 }
 
@@ -137,4 +131,17 @@ input {
 
 p {
     display:flex;
+}
+
+#settings {
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.basePage {
+    display: flex;
+    color: #ffffff;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
 }

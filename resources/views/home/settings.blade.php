@@ -10,34 +10,41 @@
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
 <body>
-<div id="topBar">
-    <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
-    <div id="flex">
-        <a class="buttonLinks" href="/settings">
-            <div class="activebuttons">
-                Settings
-            </div>
-        </a>
-        <a class="buttonLinks" href="/transactions">
-            <div class="buttons">
-                Transactions
-            </div>
-        </a>
-        <h2 id="homeplaceholdertext"><a class="buttonLinks" href="/home">Home</a></h2>
-        <a class="buttonLinks" href="/expenses">
-            <div class="buttons">
-                Expenses
-            </div>
-        </a>
-        <a class="buttonLinks" href="/">
-            <div class="buttons">
-                Log Out
-            </div>
-        </a>
+<div class="basePage">
+    <div id="topBar">
+        <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
+        <div id="flex">
+            <a class="buttonLinks" href="/settings">
+                <div class="activebuttons">
+                    Settings
+                </div>
+            </a>
+            <a class="buttonLinks" href="/transactions">
+                <div class="buttons">
+                    Transactions
+                </div>
+            </a>
+            <h2 id="homeplaceholdertext"><a class="buttonLinks" href="/home">Home</a></h2>
+            <a class="buttonLinks" href="/expenses">
+                <div class="buttons">
+                    Expenses
+                </div>
+            </a>
+            <a class="buttonLinks" href="/">
+                <div class="buttons">
+                    Log Out
+                </div>
+            </a>
+        </div>
+    </div>
+    <div id="homeText">
+        Settings
     </div>
 </div>
-<div id="homeText">
-    Settings
+<div id="settings">
+    Night/Day Mode
+    Change Username
+    Delete Account
 </div>
 </body>
 </html>

@@ -10,6 +10,7 @@
     @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
 <body>
+<div class="basePage">
     <div id="topBar">
         <a class="buttonLinks" href="/home"><img id="logo" src="/images/cashdash.svg" alt="logo"></a>
         <div id="flex">
@@ -42,5 +43,6 @@
     <div id="homeText">
         Welcome {{ auth()->user()->name }}, Ready to make some rich decisions?
     </div>
+</div>
 </body>
 </html>
