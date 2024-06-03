@@ -40,6 +40,15 @@
     <div id="homeText">
         Transactions
     </div>
+<form class="addtransaction">
+    <p class="addtransaction">New transaction</p>
+    <label for="transactionamount">amount:</label>
+    <input type="number" placeholder="Amount" id="transactionamount" name="amount" required>
+    <label for="transactionname">transction name:</label>
+    <input type="text" placeholder="transaction name" id="transactionname" name="transaction name" required>
+    <input type="button" onclick="alert('Transaction saved')" value="Save">
+</form>
+
 </div>
 </body>
 </html>
