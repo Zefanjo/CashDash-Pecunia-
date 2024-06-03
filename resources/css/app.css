@@ -216,6 +216,6 @@ input:checked + .slider:before {
 {
     display: flex;
     flex-direction: column;
-    text-align: center;
+    margin: px 0px 20px 0px;
 }
 
