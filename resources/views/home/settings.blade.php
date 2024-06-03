@@ -42,7 +42,12 @@
     </div>
 </div>
 <div id="settings">
-    <div id="lightDarkMode">Night/Day Mode</div>
+    <div id="lightDarkMode">Night/Day Mode
+        <label class="switch">
+            <input type="checkbox">
+            <span class="slider round"></span>
+        </label>
+    </div>
     <div id="changeName">Change Username</div>
     <div id="deleteAccount">Delete Account</div>
 </div>
