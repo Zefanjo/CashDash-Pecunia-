@@ -46,7 +46,7 @@
     <input type="number" placeholder="Amount" id="transactionamount" name="amount" required>
     <label for="transactionname">transction name:</label>
     <input type="text" placeholder="transaction name" id="transactionname" name="transaction name" required>
-    <input type="button" onclick="alert('Transaction saved')" value="Save">
+    <input type="button" onclick="alert('Transaction saved')" value="Save transaction">
 </form>
 
 </div>
