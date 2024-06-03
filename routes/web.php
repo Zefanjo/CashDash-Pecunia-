@@ -33,6 +33,10 @@ Route::get('/expenses', function () {
     return view('home/expenses');
 });
 
+Route::get('/change-user', function () {
+    return view('auth.change-user');
+});
+
 
 
 //use App\Http\Controllers\LoginController;
