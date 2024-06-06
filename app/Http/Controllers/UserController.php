@@ -36,7 +36,7 @@ class UserController extends Controller
         $data = $request->validated();
         $data['name'] ='name';
         $data['email'] ='email';
-        $data['password'] ='password';
+        $data['password'] ='password';npm
         $user = new User($data);
 
         $user->save();
