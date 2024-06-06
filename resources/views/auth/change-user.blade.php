@@ -5,15 +5,30 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>CashDash</title>
+    <link rel="icon" type="image/x-icon" href="/images/cashdash.svg">
+    @vite(['resources/css/app.css', 'resources/js/script.js'])
 </head>
 <body>
-<form method="POST" action="{{ route('user.update',$user) }}">
-    @csrf
-    @method('PUT')
-    <label for="name">Username:</label>
-    <input type="text" name="name" id="name" value="{{ $user->name }}" required>
-    <button type="submit">Edit Project</button>
-</form>
+<div class="basePage">
+    <h1>Change Your Username Here</h1>
+    <div id="loginBar">
+        <div id="loginContent">
+            <img id="logo" src="/images/cashdash.svg" alt="logo">
+            <div id="loginTitle">Change User</div>
+            <div id="loginFields">
+                <form method="POST" action="{{ route('login') }}">
+                    @csrf
+                    @method('PUT')
+                    <label for="name">Username:</label>
+                    <input type="text" name="name" id="name" placeholder="Username" required>
+                    <label for="password">Password:</label>
+                    <input type="text" name="password" id="password" placeholder="Password" required>
+                    <button class="submit" type="submit">Edit Name</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
 </body>
 </html>
