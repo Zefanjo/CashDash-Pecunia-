@@ -1,6 +1,8 @@
 body {
     background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 30%, rgba(89, 0, 133, 1) 100%) no-repeat fixed;
     font-family: Arial, serif;
+    height:100vh;
+    overflow:hidden;
 }
 
 input {
@@ -8,14 +10,11 @@ input {
     margin:15px;
 }
 
-#margin {
-    margin: 50px;
-}
-
 #loginBar {
     display: flex;
     justify-content: center;
     align-items: center;
+    height:70vh;
 }
 
 #loginContent {
@@ -217,7 +216,7 @@ input:checked + .slider:before {
     display: flex;
     flex-direction: row;
     align-items: center;
-    margin: 20px 0px 20px 0px;
+    margin:20px;
 }
 
 #changeName {
