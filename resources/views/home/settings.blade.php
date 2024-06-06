@@ -48,7 +48,7 @@
             <span class="slider round"></span>
         </label>
     </div>
-    <div id="changeName">Change Username</div>
+    <a id="changeName" href="/change-user">Change Username</a>
     <div id="deleteAccount">Delete Account</div>
 </div>
 </body>
