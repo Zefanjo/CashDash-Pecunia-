@@ -32,7 +32,6 @@ class UserController extends Controller
     public function store(Request $request)
     {
         $request = request::all();
-        dd(1);
         $data = $request->validated();
         $data['name'] ='name';
         $data['email'] ='email';
