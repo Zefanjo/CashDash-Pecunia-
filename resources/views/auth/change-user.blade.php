@@ -17,13 +17,16 @@
             <img id="logo" src="/images/cashdash.svg" alt="logo">
             <div id="loginTitle">Change User</div>
             <div id="loginFields">
-                <form method="POST" action="{{ route('login') }}">
+                <form style="margin:20px" action="{{route('login')}}">
+                <button class="submit" type="submit">Return</button>
+                </form>
+                <form method="POST" action="{{ route('user.update', auth()->user()) }}">
                     @csrf
                     @method('PUT')
                     <label for="name">Username:</label>
                     <input type="text" name="name" id="name" placeholder="Username" required>
                     <label for="password">Password:</label>
-                    <input type="text" name="password" id="password" placeholder="Password" required>
+                    <input type="password" name="password" id="password" placeholder="Password" required>
                     <button class="submit" type="submit">Edit Name</button>
                 </form>
             </div>

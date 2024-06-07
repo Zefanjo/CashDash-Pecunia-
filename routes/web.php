@@ -19,7 +19,7 @@ Route::get('/', function () {
 
 Route::get('/home', function () {
     return view('home/home');
-});
+})->name('home');
 
 Route::get('/transactions', function () {
     return view('home/transactions');
@@ -37,6 +37,7 @@ Route::get('/change-user', function () {
     return view('auth.change-user');
 });
 
+Route::resource('user', \App\Http\Controllers\UserController::class);
 
 
 //use App\Http\Controllers\LoginController;
