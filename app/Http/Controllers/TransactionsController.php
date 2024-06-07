@@ -31,7 +31,16 @@ class TransactionsController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        $request = request::all();
+        $data = $request->validated();
+        $data['transaction_amount'] ='transaction_amount';
+        $data['transaction_name'] ='transaction_name';
+        $data['transaction_date'] ='transaction_date'; npm
+        $transaction = new Transaction($data);
+
+        $transaction->save();
+
+        return redirect()->route('home.createTransaction');
     }
 
     /**
