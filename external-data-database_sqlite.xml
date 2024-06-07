@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <object-set>
+    <table path="main.transactions">
+      <table path="main.transactions" name="transaction_Id" from="transaction_id" to=""/>
+    </table>
+  </object-set>
+</data>
