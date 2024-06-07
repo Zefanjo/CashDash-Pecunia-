@@ -67,14 +67,16 @@ class UserController extends Controller
         echo $request->name;
         $user->name=$request->name;
         $user->save();
-        return redirect()->route('home.home');
+        return redirect()->route('home');
     }
 
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(string $id)
+    public function destroy(User $user)
     {
-        //
+        $user->delete();
+
+        return redirect()->route('login');
     }
 }

@@ -49,7 +49,11 @@
         </label>
     </div>
     <a id="changeName" href="/change-user">Change Username</a>
-    <div id="deleteAccount">Delete Account</div>
+    <form method="POST" action="{{ route('user.destroy', auth()->user()) }}">
+        @csrf
+        @method('DELETE')
+        <button class="submit" type="submit">Delete User</button>
+    </form>
 </div>
 </body>
 </html>

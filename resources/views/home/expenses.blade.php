@@ -38,7 +38,7 @@
         </div>
     </div>
     <div id="homeText">
-        Savings
+        Expenses
     </div>
 </div>
 </body>
