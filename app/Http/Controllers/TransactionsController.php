@@ -36,11 +36,11 @@ class TransactionsController extends Controller
         $data['transaction_amount'] ='transaction_amount';
         $data['transaction_name'] ='transaction_name';
         $data['transaction_date'] ='transaction_date';
-        $transaction = new Transaction($data);
-
+        $transaction = new transaction($data);
         $transaction->save();
 
-        return redirect()->route('home.createTransaction');
+
+        return redirect()->route('home.transactions');
     }
 
     /**

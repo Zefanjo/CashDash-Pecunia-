@@ -40,7 +40,7 @@
     <div id="homeText">
         Transactions
     </div>
-<form class="addtransaction" method="POST">
+<form method="POST" action="{{ route('transactions') }}">
     <p class="addtransaction">New transaction</p>
     <label for="transaction_amount">amount:</label>
     <input type="number" placeholder="Amount" id="transaction_amount" name="transaction_amount" required>

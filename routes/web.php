@@ -39,6 +39,7 @@ Route::get('/change-user', function () {
 
 Route::resource('user', \App\Http\Controllers\UserController::class);
 
+Route::resource('transaction', \App\Http\Controllers\TransactionsController::class);
 
 //use App\Http\Controllers\LoginController;
 
