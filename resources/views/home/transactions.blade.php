@@ -40,7 +40,8 @@
     <div id="homeText">
         Transactions
     </div>
-<form method="POST" action="{{ route('transactions') }}">
+<form class="addtransaction" method="POST">
+    @csrf
     <p class="addtransaction">New transaction</p>
     <label for="transaction_amount">amount:</label>
     <input type="number" placeholder="Amount" id="transaction_amount" name="transaction_amount" required>
@@ -48,7 +49,7 @@
     <input type="text" placeholder="transaction name" id="transaction_name" name="transaction_name" required>
     <label for="transaction_date">transaction date:</label>
     <input type="date" placeholder="transaction date" id="transaction_date" name="transaction_date" required>
-    <button type="submit" onclick="alert('Transaction saved')" value="Save transaction">
+    <button type="submit" onclick="alert('Transaction saved')" value="Save transaction"></button>
 </form>
 
 </div>

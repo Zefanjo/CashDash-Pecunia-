@@ -41,6 +41,8 @@ Route::resource('user', \App\Http\Controllers\UserController::class);
 
 Route::resource('transaction', \App\Http\Controllers\TransactionsController::class);
 
+Route::resource('expenses', \App\Http\Controllers\ExpensesController::class);
+
 //use App\Http\Controllers\LoginController;
 
 //Route::resource('login', LoginController::class);

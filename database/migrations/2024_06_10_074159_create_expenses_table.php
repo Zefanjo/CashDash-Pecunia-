@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->timestamps();
             $table->string('name');
-            $table->double('spent');
-            $table->date('date');
+            $table->double('money');
+            $table->string('paid_at');
         });
     }
 
