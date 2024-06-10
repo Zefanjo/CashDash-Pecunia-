@@ -14,6 +14,9 @@ return new class extends Migration
         Schema::create('expenses', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
+            $table->string('name');
+            $table->double('spent');
+            $table->date('date');
         });
     }
 
