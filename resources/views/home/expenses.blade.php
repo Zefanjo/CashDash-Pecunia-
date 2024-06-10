@@ -40,6 +40,12 @@
     <div id="homeText">
         Expenses
     </div>
+
+
+    @foreach($expenses as $expense)
+        <h2>{{ $expense->name }}</h2>
+    @endforeach
+
 </div>
 </body>
 </html>
