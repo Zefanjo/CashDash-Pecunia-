@@ -16,6 +16,7 @@ return new class extends Migration
             $table->string('transaction_name');
             $table->double('amount');
             $table->string('transaction_date');
+            $table->string('user_id');
             $table->timestamps();
         });
     }

@@ -36,7 +36,8 @@ class TransactionsController extends Controller
         ]);
         $transaction['amount'] =$request->transaction_amount;
         $transaction['transaction_name'] = $request->transaction_name;
-        $transaction['transaction_date'] =$request->transaction_date;
+        $transaction['transaction_date'] = $request->transaction_date;
+        $transaction['user_id'] = auth()->id();
         $transaction = new Transactions($transaction);
         $transaction->save();
 

@@ -38,7 +38,7 @@
         </div>
     </div>
     <div id="homeText">
-        Transactions
+        Welcome {{ auth()->user()->name }}, these are your unpaid transactions:
     </div>
 <form method="POST" class="addtransaction" action="{{route('transaction.store')}}">
     @csrf
@@ -49,7 +49,7 @@
     <input type="text" placeholder="transaction name" id="transaction_name" name="transaction_name" required>
     <label for="transaction_date">transaction date:</label>
     <input type="date" placeholder="transaction date" id="transaction_date" name="transaction_date" required>
-    <button type="submit" onclick="alert('Transaction saved')" value="Save transaction"></button>
+    <button type="submit" onclick="alert('Transaction saved')" value="Save transaction" id="transaction-submit">Save</button>
 </form>
 </div>
 </body>

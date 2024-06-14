@@ -13,5 +13,6 @@ class Transactions extends Model
         'amount',
         'transaction_name',
         'transaction_date',
+        'user_id'
     ];
 }
