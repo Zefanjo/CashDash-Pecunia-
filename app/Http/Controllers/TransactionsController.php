@@ -12,7 +12,7 @@ class TransactionsController extends Controller
      */
     public function index()
     {
-        $transactions = Transaction::all();
+        $transactions = Transactions::all();
         return view('home.transactions', ['transactions' => $transactions]);
     }
 
@@ -22,7 +22,7 @@ class TransactionsController extends Controller
     public function create()
     {
         return view('home.createTransaction', [
-            'transactions' => Transaction::all()
+            'transactions' => Transactions::all()
         ]);
     }
 
@@ -31,12 +31,13 @@ class TransactionsController extends Controller
      */
     public function store(Request $request)
     {
-        $request = request::all();
-        $data = $request->validated();
+        $data = $request->validate([
+            'name' => 'string,required,max:50'
+        ]);
         $data['transaction_amount'] ='transaction_amount';
         $data['transaction_name'] ='transaction_name';
         $data['transaction_date'] ='transaction_date';
-        $transaction = new transaction($data);
+        $transaction = new Transactions($data);
         $transaction->save();
 
 
