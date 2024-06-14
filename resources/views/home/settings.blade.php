@@ -42,9 +42,9 @@
     </div>
 </div>
 <div id="settings">
-    <div id="lightDarkMode">Night/Day Mode
-        <label class="switch">
-            <input type="checkbox">
+    <div>Night/Day Mode
+        <label for="colorToggle" class="switch">
+            <input type="checkbox" id="colorToggle">
             <span class="slider round"></span>
         </label>
     </div>
