@@ -31,17 +31,17 @@ class TransactionsController extends Controller
      */
     public function store(Request $request)
     {
-        $data = $request->validate([
-            'name' => 'string,required,max:50'
+        $transaction = $request->validate([
+            'transaction_name' => 'string|required|max:50'
         ]);
-        $data['transaction_amount'] ='transaction_amount';
-        $data['transaction_name'] ='transaction_name';
-        $data['transaction_date'] ='transaction_date';
-        $transaction = new Transactions($data);
+        $transaction['amount'] ='transaction_amount';
+        $transaction['transaction_name'] = $request->transaction_name;
+        $transaction['transaction_date'] ='transaction_date';
+        $transaction = new Transactions($transaction);
         $transaction->save();
 
 
-        return redirect()->route('home.transactions');
+        return back();
     }
 
     /**

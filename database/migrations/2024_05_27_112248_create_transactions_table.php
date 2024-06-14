@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('transactions', function (Blueprint $table) {
             $table->id();
-            $table->string('title');
-            $table->double('money');
-            $table->string('added');
+            $table->string('transaction_name');
+            $table->double('amount');
+            $table->string('transaction_date');
             $table->timestamps();
         });
     }

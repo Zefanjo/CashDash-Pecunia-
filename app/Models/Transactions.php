@@ -10,8 +10,8 @@ class Transactions extends Model
     use HasFactory;
 
     protected $fillable = [
-        'title',
-        'money',
-        'added',
+        'amount',
+        'transaction_name',
+        'transaction_date',
     ];
 }
