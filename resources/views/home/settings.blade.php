@@ -52,7 +52,8 @@
     <form method="POST" action="{{ route('user.destroy', auth()->user()) }}">
         @csrf
         @method('DELETE')
-        <button id="deleteAccount" type="submit">Delete User</button>
+        <button id="deleteAccount" type="submit" ONCLICK="myFunction()">Delete User</button>
+        <input type="checkbox" required>
     </form>
 </div>
 </body>

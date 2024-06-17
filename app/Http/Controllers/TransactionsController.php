@@ -40,7 +40,6 @@ class TransactionsController extends Controller
         $transaction['user_id'] = auth()->id();
         $transaction = new Transactions($transaction);
         $transaction->save();
-
         return back();
     }
 
@@ -71,8 +70,10 @@ class TransactionsController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Transactions $transactions)
+    public function destroy(Transactions $transaction)
     {
-        //
+        $transaction->delete();
+
+        return back();
     }
 }
