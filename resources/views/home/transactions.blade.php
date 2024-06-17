@@ -46,7 +46,7 @@
     <label for="transaction_amount">amount:</label>
     <input type="number" placeholder="Amount" id="transaction_amount" name="transaction_amount" required>
     <label for="transaction_name">transaction name:</label>
-    <input type="text" placeholder="transaction name" id="transaction_name" name="transaction_name" required>
+    <input type="text" placeholder="transaction name" id="transaction_name" name="transaction_name" required maxlength="20">
     <label for="transaction_date">transaction date:</label>
     <input type="date" placeholder="transaction date" id="transaction_date" name="transaction_date" required>
     <button type="submit" value="Save transaction" id="transaction-submit">Save</button>

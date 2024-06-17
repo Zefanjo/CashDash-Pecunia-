@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Transactions;
 use Illuminate\Http\Request;
+use function Laravel\Prompts\alert;
 
 class TransactionsController extends Controller
 {
@@ -32,7 +33,7 @@ class TransactionsController extends Controller
     public function store(Request $request)
     {
         $transaction = $request->validate([
-            'transaction_name' => 'string|required|max:50'
+            'transaction_name' => 'string|required|max:20'
         ]);
         $transaction['amount'] =$request->transaction_amount;
         $transaction['transaction_name'] = $request->transaction_name;
