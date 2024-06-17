@@ -41,7 +41,6 @@ class TransactionsController extends Controller
         $transaction = new Transactions($transaction);
         $transaction->save();
 
-
         return back();
     }
 
