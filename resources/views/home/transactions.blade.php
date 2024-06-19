@@ -55,13 +55,16 @@
     <div id="transactions-display">
         @foreach ($transactions as $transaction)
 
-            <form>
+            <form action="{{ route('transaction.topaid', $transaction) }}" method="post">
+                @csrf
             <div>
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
-                    <input type="checkbox" required>
+                    <label>
+                        <input type="checkbox" required>
+                    </label>
                     <button type="submit" value="Transaction paid" class="paid-button">Paid</button>
-            </div>
                 </li>
+            </div>
 
             </form>
         @endforeach

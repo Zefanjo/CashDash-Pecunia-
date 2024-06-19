@@ -77,4 +77,8 @@ class TransactionsController extends Controller
 
         return back();
     }
+
+    public function toPaid(Request $request, Transactions $transaction){
+
+    }
 }
