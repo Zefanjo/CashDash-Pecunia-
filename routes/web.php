@@ -21,7 +21,7 @@ Route::get('/home', function () {
     return view('home/home');
 })->name('home');
 
-Route::get('/transactions', function () {
+Route::get('/transaction', function () {
     return view('home/transactions');
 });
 

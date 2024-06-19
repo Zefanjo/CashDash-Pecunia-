@@ -19,7 +19,7 @@
                     Settings
                 </div>
             </a>
-            <a class="buttonLinks" href="/transactions">
+            <a class="buttonLinks" href="/transaction">
                 <div class="buttons">
                     Transactions
                 </div>
