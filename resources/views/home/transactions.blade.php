@@ -59,7 +59,7 @@
             <div>
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
                     <input type="checkbox" required>
-                    <button type="submit" value="Transaction paid">Paid</button>
+                    <button type="submit" value="Transaction paid" class="paid-button">Paid</button>
             </div>
                 </li>
 

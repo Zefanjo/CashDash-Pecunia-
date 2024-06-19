@@ -236,6 +236,8 @@ body.alt-background {
 #transaction-submit{
     width: 60px;
     height: 20px;
+    color:white;
+    background-color: #3a0057;
 }
 
 #button {
@@ -258,3 +260,10 @@ body.alt-background {
     border-radius: 10px;
 }
 
+.paid-button{
+    color: grey;
+    background-color: #1a202c;
+    border: 3px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+}
