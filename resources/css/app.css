@@ -263,11 +263,14 @@ body.alt-background {
 #transactions-display {
     display:flex;
     justify-content: space-between;
+    height
     width: 750px;
+    height: 400px;
     flex-direction: column;
     background-color: #3a0057;
     padding: 10px;
     border-radius: 10px;
+    overflow-y: auto;
 }
 
 #transactions-display.alt-background {
