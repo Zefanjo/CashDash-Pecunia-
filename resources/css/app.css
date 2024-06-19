@@ -266,8 +266,15 @@ body.alt-background {
 
 .paid-button{
     color: grey;
+    align-self: flex-end;
     background-color: #1a202c;
     border: 3px solid black;
     border-radius: 10px;
     overflow: hidden;
+}
+
+#transaction-list{
+    display: flex;
+    align-content: space-between;
+    padding: 5px;
 }

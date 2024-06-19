@@ -56,10 +56,12 @@
         @foreach ($transactions as $transaction)
 
             <form>
-            <div>
+            <div id="transaction-list">
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
+
                     <input type="checkbox" required>
-                    <button type="submit" value="Transaction paid" class="paid-button">Mark as paid</button>
+                    <button type="submit" value="Transaction paid" class="paid-button">Mark as paid
+
             </div>
                 </li>
 
