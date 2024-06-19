@@ -51,6 +51,21 @@
     <input type="date" placeholder="transaction date" id="transaction_date" name="transaction_date" required>
     <button type="submit" value="Save transaction" id="transaction-submit">Save</button>
 </form>
+
+    <div>
+    <ul>
+        @foreach ($transactions as $transaction)
+            <form>
+            <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}
+
+                <button type="submit" value="Transaction paid" id="transaction-paid">Paid</button>
+            </li>
+            </form>
+        @endforeach
+    </ul>
+    </div>
+
+
 </div>
 </body>
 </html>

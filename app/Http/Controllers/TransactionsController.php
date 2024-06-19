@@ -35,7 +35,7 @@ class TransactionsController extends Controller
         $transaction = $request->validate([
             'transaction_name' => 'string|required|max:20'
         ]);
-        $transaction['amount'] =$request->transaction_amount;
+        $transaction['amount'] = $request->transaction_amount;
         $transaction['transaction_name'] = $request->transaction_name;
         $transaction['transaction_date'] = $request->transaction_date;
         $transaction['user_id'] = auth()->id();
