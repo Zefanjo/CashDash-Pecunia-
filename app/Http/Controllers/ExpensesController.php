@@ -21,9 +21,7 @@ class ExpensesController extends Controller
      */
     public function create()
     {
-        //return view('home.createExpenses', [
-        //    'expenses' => Expenses::all()
-        //]);
+
     }
 
     /**
@@ -31,16 +29,7 @@ class ExpensesController extends Controller
      */
     public function store(Request $request)
     {
-    //    $request = request::all();
-    //    $data = $request->validated();
-    //    $data['name'] ='name';
-    //    $data['spent'] ='spent';
-    //    $data['date'] ='date';
-    //    $expenses = new Expenses($data);
 
-    //    $expenses->save();
-
-    //    return redirect()->route('home.createExpenses');
     }
 
     /**

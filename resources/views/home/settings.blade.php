@@ -19,7 +19,7 @@
                     Settings
                 </div>
             </a>
-            <a class="buttonLinks" href="/transactions">
+            <a class="buttonLinks" href="/transaction">
                 <div class="buttons">
                     Transactions
                 </div>
@@ -52,7 +52,7 @@
     <form method="POST" action="{{ route('user.destroy', auth()->user()) }}">
         @csrf
         @method('DELETE')
-        <button id="deleteAccount" type="submit" ONCLICK="myFunction()">Delete User</button>
+        <button id="button" type="submit" ONCLICK="myFunction()">Delete User</button>
         <input type="checkbox" required>
     </form>
 </div>
