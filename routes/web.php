@@ -40,6 +40,7 @@ Route::get('/change-user', function () {
 Route::resource('user', \App\Http\Controllers\UserController::class);
 
 Route::resource('transaction', \App\Http\Controllers\TransactionsController::class);
+Route::post('transaction/topaid/{transaction}', [\App\Http\Controllers\TransactionsController::class, 'toPaid'])->name('transaction.topaid');
 
 Route::resource('expenses', \App\Http\Controllers\ExpensesController::class);
 
