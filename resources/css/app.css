@@ -238,7 +238,7 @@ body.alt-background {
     height: 30px;
     color: lightgrey;
     background-color: #3a0057;
-    border: 4px solid darkslategrey;
+    border: 4px solid #3a0057;
     border-radius: 10px;
     overflow: hidden;
 }
