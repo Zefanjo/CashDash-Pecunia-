@@ -59,11 +59,14 @@
             <div id="transaction-list">
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
 
-                    <input type="checkbox" required>
-                    <button type="submit" value="Transaction paid" class="paid-button">Mark as paid
+                    <label>
+                        <input type="checkbox" required>
+                    </label>
+                    <button type="submit" value="Transaction paid" class="paid-button">Mark as paid</button>
 
-            </div>
                 </li>
+            </div>
+
 
             </form>
         @endforeach
