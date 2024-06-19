@@ -13,7 +13,7 @@ class TransactionsController extends Controller
      */
     public function index()
     {
-        $transactions = Transactions::where("user_id", auth()->user()->id)->get();
+        $transactions = Transactions::where("user_id", auth()->user()->id)->get()->sortBy('transaction_date');
         return view('home.transactions', ['transactions' => $transactions]);
     }
 
