@@ -235,9 +235,13 @@ body.alt-background {
 
 #transaction-submit{
     width: 60px;
-    height: 20px;
-    color:white;
+    height: 30px;
+    color: lightgrey;
     background-color: #3a0057;
+    border: 4px solid darkslategrey;
+    border-radius: 10px;
+    overflow: hidden;
+}
 }
 
 #button {
