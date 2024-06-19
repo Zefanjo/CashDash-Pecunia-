@@ -57,11 +57,10 @@
 
             <form>
             <div>
-                <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
+                <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }} <button type="submit" value="Transaction paid">Paid</button><input type="checkbox" required>
             </div>
+                </li>
 
-               <div> <button type="submit" value="Transaction paid">Paid</button> </div>
-            </li>
             </form>
         @endforeach
     </div>
