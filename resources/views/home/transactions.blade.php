@@ -54,6 +54,7 @@
 
     <div id="transactions-display">
         @foreach ($transactions as $transaction)
+
             <form>
             <div>
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
