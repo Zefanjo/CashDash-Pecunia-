@@ -52,17 +52,17 @@
     <button type="submit" value="Save transaction" id="transaction-submit">Save</button>
 </form>
 
-    <div>
-    <ul>
+    <div id="transactions-display">
         @foreach ($transactions as $transaction)
             <form>
-            <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}
+            <div>
+                <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
+            </div>
 
-                <button type="submit" value="Transaction paid" id="transaction-paid">Paid</button>
+               <div> <button type="submit" value="Transaction paid">Paid</button> </div>
             </li>
             </form>
         @endforeach
-    </ul>
     </div>
 
 
