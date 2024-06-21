@@ -26,6 +26,14 @@ input {
     overflow: hidden;
 }
 
+#loginContent.alt-background {
+    background-color: cornflowerblue;
+    width:750px;
+    height:400px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
 #loginTitle {
     display:flex;
     justify-content: center;
@@ -260,10 +268,9 @@ body.alt-background {
     outline: inherit;
 }
 
-#transactions-display {
+#transactionsDisplay {
     display:flex;
     justify-content: space-between;
-    height
     width: 750px;
     height: 400px;
     flex-direction: column;
@@ -273,14 +280,16 @@ body.alt-background {
     overflow-y: auto;
 }
 
-#transactions-display.alt-background {
+#transactionsDisplay.alt-background {
     display:flex;
     justify-content: space-between;
     width: 750px;
+    height:400px;
     flex-direction: column;
     background-color: cornflowerblue;
     padding: 10px;
     border-radius: 10px;
+    overflow-y: auto;
 }
 
 .paid-button{
@@ -292,7 +301,7 @@ body.alt-background {
     overflow: hidden;
 }
 
-#transaction-list{
+.transaction-list{
     display: flex;
     align-content: space-between;
     padding: 5px;

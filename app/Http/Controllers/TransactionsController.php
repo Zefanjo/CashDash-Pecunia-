@@ -2,8 +2,10 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Expenses;
 use App\Models\Transactions;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Date;
 use function Laravel\Prompts\alert;
 
 class TransactionsController extends Controller
@@ -55,9 +57,16 @@ class TransactionsController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Transactions $transactions)
+    public function edit(Transactions $transaction)
     {
-        //
+        $expense['name'] = $transaction->transaction_name;
+        $expense['amount'] = $transaction->amount;
+        $expense['paid_at'] = Date::now();
+        $expense = new Expenses($expense);
+        $expense->save();
+        $transaction->delete();
+        $expenses = Expenses::all();
+        return view('home.expenses', ['expenses' => $expenses]);
     }
 
     /**
@@ -65,7 +74,10 @@ class TransactionsController extends Controller
      */
     public function update(Request $request, Transactions $transactions)
     {
-        //
+        echo $request->name;
+        $transactions->paid_at=$request->paid_at;
+        $transactions->save();
+        return redirect()->route('expenses');
     }
 
     /**

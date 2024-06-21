@@ -52,11 +52,11 @@
     <button type="submit" value="Save transaction" id="transaction-submit">Save</button>
 </form>
 
-    <div id="transactions-display">
+    <div id="transactionsDisplay">
         @foreach ($transactions as $transaction)
 
-            <form>
-            <div id="transaction-list">
+            <form action="{{ route('transaction.edit', $transaction) }}">
+            <div class="transaction-list">
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
 
                     <label>

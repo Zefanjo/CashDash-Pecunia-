@@ -41,11 +41,20 @@
         Expenses
     </div>
 
+    <div class="transactionsDisplay">
+    @foreach ($expenses as $expense)
 
-    @foreach($expenses as $expense)
-        <h2>{{ $expense->name }}</h2>
+        <form>
+            <div class="transaction-list">
+                <li>Name: {{ $expense['name'] }}, amount: {{ $expense['amount'] }}, Paid At: {{ $expense['paid_at'] }}
+
+                </li>
+            </div>
+
+
+        </form>
     @endforeach
-
+    </div>
 </div>
 </body>
 </html>
