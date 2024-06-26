@@ -41,7 +41,7 @@
         Expenses
     </div>
 
-    <div class="transactionsDisplay">
+    <div id="transactionsDisplay">
     @foreach ($expenses as $expense)
 
         <form>
