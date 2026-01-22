@@ -52,10 +52,13 @@
     <button type="submit" value="Save transaction" id="transaction-submit">Save</button>
 </form>
 
+    {!! $transactions->links() !!}
     <div id="transactionsDisplay">
         @foreach ($transactions as $transaction)
 
-            <form action="{{ route('transaction.edit', $transaction) }}">
+            <form method="POST" action="{{ route('transaction.update', $transaction) }}">
+                @csrf
+                @method('PUT')
             <div class="transaction-list">
                 <li>Name: {{ $transaction['transaction_name'] }}, amount: {{ $transaction['amount'] }}, date: {{ $transaction['transaction_date'] }}
 

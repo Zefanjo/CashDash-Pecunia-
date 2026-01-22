@@ -15,7 +15,7 @@ class TransactionsController extends Controller
      */
     public function index()
     {
-        $transactions = Transactions::where("user_id", auth()->user()->id)->get()->sortBy('transaction_date');
+        $transactions = Transactions::where("user_id", auth()->id())->orderBy('transaction_date', 'ASC')->paginate(20);
         return view('home.transactions', ['transactions' => $transactions]);
     }
 
@@ -55,29 +55,23 @@ class TransactionsController extends Controller
     }
 
     /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Transactions $transaction)
-    {
-        $expense['name'] = $transaction->transaction_name;
-        $expense['amount'] = $transaction->amount;
-        $expense['paid_at'] = Date::now();
-        $expense = new Expenses($expense);
-        $expense->save();
-        $transaction->delete();
-        $expenses = Expenses::all();
-        return view('home.expenses', ['expenses' => $expenses]);
-    }
-
-    /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, Transactions $transactions)
+    public function update(Request $request, Transactions $transaction)
     {
-        echo $request->name;
-        $transactions->paid_at=$request->paid_at;
-        $transactions->save();
-        return redirect()->route('expenses');
+        if ($transaction->user_id != auth()->id()) {
+            return false;
+        }
+
+        $expense = new Expenses([
+            'name' => $transaction->transaction_name,
+            'amount' => $transaction->amount,
+            'paid_at' => Date::now(),
+        ]);
+        $expense->save();
+        $transaction->delete();
+
+        return redirect()->route('expenses.index');
     }
 
     /**

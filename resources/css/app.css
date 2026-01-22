@@ -306,3 +306,7 @@ body.alt-background {
     align-content: space-between;
     padding: 5px;
 }
+
+@media screen and (max-width: 430px) {
+
+}
